@@ -42,7 +42,7 @@
     "@types/node": "20.14.11",
     "@typescript-eslint/eslint-plugin": "7.16.1",
     "@typescript-eslint/parser": "7.16.1",
-    "@vitest/ui": "3.0.9",
+    "@vitest/ui": "4.1.8",
     "eslint": "8.57.0",
     "eslint-plugin-qwik": "^1.12.1",
     "graphqurl": "^2.0.0",
@@ -53,7 +53,7 @@
     "vite": "5.4.21",
     "vite-plugin-graphql-codegen": "^3.5.0",
     "vite-tsconfig-paths": "^4.2.1",
-    "vitest": "3.0.9",
+    "vitest": "4.1.8",
     "wrangler": "^4.6.0"
   },
   "dependencies": {
